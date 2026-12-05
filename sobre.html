@@ -1,63 +1,348 @@
-<!DOCTYPE html><html lang="pt">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ELO EMPREGO | Sobre Nós</title>
-    <link rel="stylesheet" href="css/estilo.css">
-</head>
-<body><header>
-    <h1>ELO EMPREGO</h1>
-    <p>A ponte entre o talento e a oportunidade.</p>
 
-    <nav>
-        <a href="index.html">Início</a>
-        <a href="sobre.html">Sobre Nós</a>
-        <a href="servicos.html">Serviços</a>
-        <a href="contacto.html">Contacto</a>
-    </nav>
-</header>
+/* ==================================
+   1. CONFIGURAÇÕES GERAIS
+================================== */
 
-<main class="sobre-nos">
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    <section class="introducao">
-        <h2>Sobre Nós</h2>
-        <p>
-            A ELO EMPREGO é uma agência dedicada à ligação entre
-            pessoas que procuram emprego e empresas que necessitam
-            de profissionais qualificados.
-        </p>
-    </section>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
 
-    <section class="caixas-sobre">
+/* ==================================
+   2. CABEÇALHO
+================================== */
 
-        <div class="caixa-sobre">
-            <h3>Missão</h3>
-            <p>Facilitar o acesso ao mercado de trabalho.</p>
-        </div>
+header {
+    background-color: #123b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
 
-        <div class="caixa-sobre">
-            <h3>Visão</h3>
-            <p>Ser uma agência de referência na promoção do emprego.</p>
-        </div>
+header h1 {
+    margin-bottom: 10px;
+}
 
-        <div class="caixa-sobre">
-            <h3>Os nossos valores</h3>
-            <ul>
-                <li>Responsabilidade</li>
-                <li>Transparência</li>
-                <li>Profissionalismo</li>
-                <li>Compromisso</li>
-            </ul>
-        </div>
+/* ==================================
+   3. MENU DE NAVEGAÇÃO
+================================== */
 
-    </section>
+nav {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
 
-</main>
+nav a {
+    text-decoration: none;
+    color: #123b70;
+    margin: 10px;
+    font-weight: bold;
+}
 
-<footer>
-    <p>&copy; 2026 ELO EMPREGO. Todos os direitos reservados.</p>
-    <p>A ponte entre o talento e a oportunidade.</p>
-</footer>
+nav a:hover {
+    color: orange;
+}
 
-</body>
-</html>
+/* ==================================
+   4. CONTEÚDO PRINCIPAL
+================================== */
+
+main {
+    padding: 60px;
+    text-align: center;
+}
+
+main h2 {
+    color: #123b70;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+main p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+main a {
+    display: inline-block;
+    background-color: #123b70;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+main a:hover {
+    background-color: orange;
+}
+
+/* ==================================
+   5. RODAPÉ
+================================== */
+
+footer {
+    background-color: #123b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* ==================================
+   6. TABELA DE VAGAS
+================================== */
+
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #123b70;
+    color: white;
+}
+
+tr:hover {
+    background-color: #e8f0fa;
+}
+
+/* ==================================
+   7. FORMULÁRIO
+================================== */
+
+form {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+/* ==================================
+   8. BOTÕES
+================================== */
+
+button {
+    background-color: #123b70;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orange;
+}
+
+/* ==================================
+   9. IMAGENS COM CSS GRID
+================================== */
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.imagens img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ==================================
+   10. PÁGINA SOBRE NÓS
+================================== */
+
+.sobre-nos {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.introducao {
+    margin-bottom: 50px;
+}
+
+.introducao h2 {
+    color: #123b70;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.introducao p {
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: center;
+}
+
+.caixas-sobre {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.caixa-sobre {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    border-top: 5px solid #123b70;
+    transition: transform 0.3s;
+}
+
+.caixa-sobre:hover {
+    transform: translateY(-5px);
+}
+
+.caixa-sobre h3 {
+    color: #123b70;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.caixa-sobre p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.caixa-sobre ul {
+    list-style: none;
+}
+
+.caixa-sobre li {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ==================================
+   11. RESPONSIVIDADE
+================================== */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    main {
+        padding: 25px;
+    }
+
+    .sobre-nos {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .introducao h2 {
+        font-size: 26px;
+    }
+
+    .caixas-sobre {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .imagens {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+}
+
+/* ==================================
+   12. ECRÃS PEQUENOS
+================================== */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .caixa-sobre {
+        padding: 20px;
+    }
+
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+}
