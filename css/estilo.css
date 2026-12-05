@@ -337,6 +337,87 @@ button:hover {
         padding: 15px;
     }
 
+   
+/* ==================================
+   PÁGINA INICIAL
+================================== */
+
+.inicio {
+    padding: 50px 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.destaque-inicio {
+    text-align: center;
+    padding: 45px 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.destaque-inicio h2 {
+    color: #123b70;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.destaque-inicio p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.botao-inicio {
+    display: inline-block;
+    background-color: #123b70;
+    color: white;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.botao-inicio:hover {
+    background-color: orange;
+}
+
+.beneficios {
+    margin-top: 60px;
+}
+
+.beneficios h2 {
+    text-align: center;
+    color: #123b70;
+    margin-bottom: 30px;
+}
+
+.beneficios .caixas-sobre {
+    margin-top: 25px;
+}
+
+@media screen and (max-width: 768px) {
+
+    .inicio {
+        padding: 25px 15px;
+    }
+
+    .destaque-inicio {
+        padding: 30px 15px;
+    }
+
+    .destaque-inicio h2 {
+        font-size: 26px;
+    }
+
+    .destaque-inicio p {
+        font-size: 16px;
+    }
+}
+
+
     .caixa-sobre {
         padding: 20px;
     }
