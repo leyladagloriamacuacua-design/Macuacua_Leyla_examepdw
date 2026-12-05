@@ -427,3 +427,142 @@ button:hover {
         padding: 15px;
     }
 }
+
+/* ==================================
+   PÁGINA DE SERVIÇOS
+================================== */
+
+.pagina-servicos {
+    max-width: 1150px;
+    margin: auto;
+    padding: 50px 30px;
+}
+
+/* Introdução */
+
+.introducao-servicos {
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 45px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.introducao-servicos h2 {
+    color: #123b70;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.introducao-servicos p {
+    max-width: 800px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Vagas */
+
+.vagas h2 {
+    color: #123b70;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.tabela-responsiva table {
+    width: 100%;
+    margin: 0;
+    min-width: 600px;
+}
+
+.tabela-responsiva th {
+    padding: 18px;
+}
+
+.tabela-responsiva td {
+    padding: 18px;
+}
+
+/* Botão candidatar */
+
+.btn-candidatar {
+    display: inline-block;
+    background-color: #123b70;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.btn-candidatar:hover {
+    background-color: orange;
+}
+
+/* Informação adicional */
+
+.informacao-vagas {
+    background-color: white;
+    padding: 40px 25px;
+    margin-top: 45px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.informacao-vagas h2 {
+    color: #123b70;
+    margin-bottom: 20px;
+}
+
+.informacao-vagas p {
+    max-width: 750px;
+    margin: 15px auto 25px;
+    line-height: 1.8;
+}
+
+.botao-servicos {
+    display: inline-block;
+    background-color: #123b70;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao-servicos:hover {
+    background-color: orange;
+}
+
+/* Responsividade */
+
+@media screen and (max-width: 768px) {
+
+    .pagina-servicos {
+        padding: 25px 15px;
+    }
+
+    .introducao-servicos h2 {
+        font-size: 25px;
+    }
+
+    .vagas h2 {
+        font-size: 24px;
+    }
+
+    .informacao-vagas {
+        padding: 25px 15px;
+    }
+}
+
+
