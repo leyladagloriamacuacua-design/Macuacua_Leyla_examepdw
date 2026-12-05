@@ -1,99 +1,101 @@
+
+// ==========================================
+// 1. FORMULÁRIO DE CONTACTO
+// ==========================================
+
 const formulario = document.getElementById("formContacto");
- 
+
 if (formulario) {
- 
+
     formulario.addEventListener("submit", function(event) {
- 
-        const nome = document.getElementById("nome").value;
-        const email = document.getElementById("email").value;
-        const telefone = document.getElementById("telefone").value;
+
+        // Impedir envio automático
+        event.preventDefault();
+
+        // Recolher os valores dos campos
+        const nome = document.getElementById("nome").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const telefone = document.getElementById("telefone").value.trim();
         const assunto = document.getElementById("assunto").value;
-        const mensagem = document.getElementById("mensagem").value;
+        const mensagem = document.getElementById("mensagem").value.trim();
         const dataNascimento = document.getElementById("dataNascimento").value;
 
-
         // Validar nome
-        if (nome.trim() === "") {
-            event.preventDefault();
+        if (nome === "") {
             alert("Por favor, introduza o seu nome!");
             return;
         }
- 
+
         // Validar e-mail
-        if (!email.includes("@") || !email.includes(".")) {
-            event.preventDefault();
+        const formatoEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!formatoEmail.test(email)) {
             alert("Por favor, introduza um e-mail válido!");
             return;
         }
- 
+
         // Validar telefone
         if (!/^\d{9}$/.test(telefone)) {
-            event.preventDefault();
             alert("O telefone deve ter exactamente 9 dígitos!");
             return;
         }
- 
+
         // Validar assunto
         if (assunto === "") {
-            event.preventDefault();
             alert("Por favor, seleccione um assunto!");
             return;
         }
 
         // Validar data de nascimento
-        if (dataNascimento == "") {
-            event.preventDefault();
+        if (dataNascimento === "") {
             alert("Por favor, introduza a sua data de nascimento!");
             return;
         }
- 
+
         // Validar mensagem
-        if (mensagem.trim() === "") {
-            event.preventDefault();
+        if (mensagem === "") {
             alert("Por favor, escreva uma mensagem!");
             return;
         }
- 
-        event.preventDefault();
- 
-        alert("Mensagem enviada com sucesso!");
- 
+
+        // Confirmar validação
+        alert("Formulário validado com sucesso!");
+
+        // Limpar formulário
         formulario.reset();
- 
+
     });
- 
+
 }
- 
- 
-// ==================================
+
+
+// ==========================================
 // 2. BOTÕES DE CANDIDATURA
-// ==================================
- 
+// ==========================================
+
 const botoesCandidatar = document.querySelectorAll(".btn-candidatar");
- 
+
 botoesCandidatar.forEach(function(botao) {
- 
-    // Evento CLICK
+
+    // Evento de clique
     botao.addEventListener("click", function() {
- 
-        alert("A sua candidatura foi registada com sucesso!");
- 
+
+        alert("Para concluir a candidatura, preencha o formulário de contacto!");
+
     });
- 
- 
-    // Evento MOUSEOVER
+
+    // Quando o rato passa sobre o botão
     botao.addEventListener("mouseover", function() {
- 
+
         botao.style.backgroundColor = "orange";
- 
+
     });
- 
- 
-    // Evento MOUSEOUT
+
+    // Quando o rato sai do botão
     botao.addEventListener("mouseout", function() {
- 
+
         botao.style.backgroundColor = "#123b70";
- 
+
     });
- 
+
 });
