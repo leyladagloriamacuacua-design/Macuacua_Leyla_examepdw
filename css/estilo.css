@@ -565,4 +565,127 @@ button:hover {
     }
 }
 
+/* ==================================
+   PÁGINA DE CONTACTO
+================================== */
+
+.pagina-contacto {
+    max-width: 1000px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+/* Introdução */
+
+.introducao-contacto {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.introducao-contacto h2 {
+    color: #123b70;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.introducao-contacto p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Formulário */
+
+.formulario-contacto {
+    background-color: white;
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.formulario-contacto h3 {
+    color: #123b70;
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.formulario-contacto form {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+}
+
+.formulario-contacto label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+    color: #123b70;
+}
+
+.formulario-contacto input,
+.formulario-contacto select,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-contacto textarea {
+    height: 140px;
+    resize: vertical;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto select:focus,
+.formulario-contacto textarea:focus {
+    outline: none;
+    border-color: #123b70;
+}
+
+.formulario-contacto button {
+    width: 100%;
+    padding: 14px;
+    background-color: #123b70;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.formulario-contacto button:hover {
+    background-color: orange;
+}
+
+/* Responsividade */
+
+@media screen and (max-width: 600px) {
+
+    .pagina-contacto {
+        padding: 25px 15px;
+    }
+
+    .introducao-contacto h2 {
+        font-size: 26px;
+    }
+
+    .formulario-contacto {
+        padding: 22px;
+    }
+
+    .formulario-contacto h3 {
+        font-size: 21px;
+    }
+}
+
 
