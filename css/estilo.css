@@ -1,3 +1,8 @@
+
+/* ==================================
+   1. CONFIGURAÇÕES GERAIS
+================================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -11,7 +16,7 @@ body {
 }
 
 /* ==================================
-   2. CABECALHO
+   2. CABEÇALHO
 ================================== */
 
 header {
@@ -21,8 +26,12 @@ header {
     padding: 30px;
 }
 
+header h1 {
+    margin-bottom: 10px;
+}
+
 /* ==================================
-   3. MENU DE NAVEGACAO
+   3. MENU DE NAVEGAÇÃO
 ================================== */
 
 nav {
@@ -38,7 +47,7 @@ nav {
 nav a {
     text-decoration: none;
     color: #123b70;
-    margin: 15px;
+    margin: 10px;
     font-weight: bold;
 }
 
@@ -47,7 +56,7 @@ nav a:hover {
 }
 
 /* ==================================
-   4. CONTEUDO PRINCIPAL
+   4. CONTEÚDO PRINCIPAL
 ================================== */
 
 main {
@@ -80,7 +89,7 @@ main a:hover {
 }
 
 /* ==================================
-   5. RODAPE
+   5. RODAPÉ
 ================================== */
 
 footer {
@@ -88,6 +97,10 @@ footer {
     color: white;
     text-align: center;
     padding: 20px;
+}
+
+footer p {
+    margin-bottom: 8px;
 }
 
 /* ==================================
@@ -118,7 +131,7 @@ tr:hover {
 }
 
 /* ==================================
-   7. FORMULARIO
+   7. FORMULÁRIO
 ================================== */
 
 form {
@@ -152,7 +165,7 @@ textarea {
 }
 
 /* ==================================
-   8. BOTOES
+   8. BOTÕES
 ================================== */
 
 button {
@@ -189,14 +202,84 @@ button:hover {
 }
 
 /* ==================================
-   10. RESPONSIVIDADE
+   10. PÁGINA SOBRE NÓS
 ================================== */
 
-@media screen and (max-width: 600px) {
+.sobre-nos {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.introducao {
+    margin-bottom: 50px;
+}
+
+.introducao h2 {
+    color: #123b70;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.introducao p {
+    max-width: 850px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 18px;
+    text-align: center;
+}
+
+.caixas-sobre {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.caixa-sobre {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    border-top: 5px solid #123b70;
+    transition: transform 0.3s;
+}
+
+.caixa-sobre:hover {
+    transform: translateY(-5px);
+}
+
+.caixa-sobre h3 {
+    color: #123b70;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.caixa-sobre p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.caixa-sobre ul {
+    list-style: none;
+}
+
+.caixa-sobre li {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ==================================
+   11. RESPONSIVIDADE
+================================== */
+
+@media screen and (max-width: 768px) {
 
     nav {
         flex-direction: column;
-        gap: 15px;
+        gap: 10px;
     }
 
     nav a {
@@ -204,17 +287,25 @@ button:hover {
     }
 
     main {
+        padding: 25px;
+    }
+
+    .sobre-nos {
         padding: 20px;
+        margin: 20px auto;
     }
 
-    section.imagens {
-        display: grid;
+    .introducao h2 {
+        font-size: 26px;
+    }
+
+    .caixas-sobre {
         grid-template-columns: 1fr;
-        gap: 15px;
+        gap: 20px;
     }
 
-    section.imagens img {
-        width: 100%;
+    .imagens {
+        grid-template-columns: 1fr;
     }
 
     table {
@@ -225,5 +316,33 @@ button:hover {
     th,
     td {
         padding: 8px;
+    }
+}
+
+/* ==================================
+   12. ECRÃS PEQUENOS
+================================== */
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .caixa-sobre {
+        padding: 20px;
+    }
+
+    form {
+        width: 100%;
+        padding: 15px;
     }
 }
