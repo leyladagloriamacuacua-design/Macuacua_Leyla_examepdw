@@ -687,5 +687,8 @@ button:hover {
         font-size: 21px;
     }
 }
+#formContacto {
+    border: 1px solid #123b70;
+}
 
 
