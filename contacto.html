@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ELO EMPREGO | Contacto</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <h1>ELO EMPREGO</h1>
+        <p>A ponte entre o talento e a oportunidade.</p>
+    </header>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre Nós</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="pagina-contacto">
+
+        <section class="introducao-contacto">
+
+            <h2>Entre em Contacto</h2>
+
+            <p>
+                Estamos disponíveis para esclarecer as suas dúvidas,
+                receber sugestões e ajudá-lo a encontrar oportunidades
+                profissionais.
+            </p>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section class="formulario-contacto">
+
+            <h3>Envie-nos uma mensagem</h3>
+
+            <form id="formContacto" novalidate>
+
+                <label for="nome">Nome completo</label>
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite o seu nome completo"
+                    required
+                >
+
+                <label for="email">E-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite o seu e-mail"
+                    required
+                >
+
+                <label for="telefone">Telefone</label>
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="Digite o seu telefone"
+                    required
+                >
+
+                <label for="dataNascimento">Data de Candidatura</label>
+                <input
+                    type="date"
+                    id="dataNascimento"
+                    name="dataCandidatura"
+                    required
+                >
+
+                <label for="assunto">Assunto</label>
+
+                <select id="assunto" name="assunto" required>
+
+                    <option value="">Seleccione a sua opção</option>
+
+                    <option value="emprego">
+                        Procura de emprego
+                    </option>
+
+                    <option value="empresa">
+                        Sou uma empresa
+                    </option>
+
+                    <option value="duvida">
+                        Outra dúvida
+                    </option>
+
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    placeholder="Escreva a sua mensagem..."
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar Mensagem
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>
+            &copy; 2026 ELO EMPREGO.
+            Todos os direitos reservados.
+        </p>
+
+        <p>A ponte entre o talento e a oportunidade.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

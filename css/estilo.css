@@ -1,0 +1,368 @@
+/* ==================================
+   1. CONFIGURAÇÕES GERAIS
+   ================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* ==================================
+   2. CABEÇALHO E NAVEGAÇÃO
+   ================================== */
+
+header {
+    background-color: #123b70;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #123b70;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.ativo {
+    color: orange;
+}
+
+/* ==================================
+   3. ESTRUTURA DAS PÁGINAS E BOTÕES
+   ================================== */
+
+main,
+.inicio,
+.sobre-nos,
+.pagina-servicos,
+.pagina-contacto {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+h2 {
+    color: #123b70;
+    margin-bottom: 18px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.destaque-inicio,
+.introducao-servicos,
+.informacao-vagas,
+.formulario-contacto,
+form {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 35px 25px;
+}
+
+main a,
+.botao-inicio,
+.btn-candidatar,
+.botao-servicos,
+button {
+    display: inline-block;
+    background-color: #123b70;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+main a:hover,
+.botao-inicio:hover,
+.btn-candidatar:hover,
+.botao-servicos:hover,
+button:hover {
+    background-color: orange;
+}
+
+/* ==================================
+   4. SOBRE NÓS E BENEFÍCIOS (GRID)
+   ================================== */
+
+.introducao,
+.introducao-contacto {
+    margin-bottom: 40px;
+}
+
+.introducao p,
+.destaque-inicio p,
+.introducao-servicos p,
+.informacao-vagas p,
+.introducao-contacto p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.caixas-sobre {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.caixa-sobre {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #123b70;
+    transition: transform 0.3s;
+}
+
+.caixa-sobre:hover {
+    transform: translateY(-5px);
+}
+
+.caixa-sobre h3 {
+    color: #123b70;
+    margin-bottom: 15px;
+}
+
+.caixa-sobre ul {
+    list-style: none;
+}
+
+.caixa-sobre li {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.beneficios {
+    margin-top: 50px;
+}
+
+/* ==================================
+   5. IMAGENS ORGANIZADAS (3 IMAGENS)
+   ================================== */
+
+.imagens {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 35px auto;
+}
+
+.imagens img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ==================================
+   6. TABELA DE VAGAS
+   ================================== */
+
+.vagas {
+    margin-top: 35px;
+}
+
+.tabela-responsiva {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background-color: #123b70;
+    color: white;
+}
+
+tr:hover {
+    background-color: #e8f0fa;
+}
+
+.btn-candidatar {
+    margin-top: 0;
+    padding: 9px 14px;
+    white-space: nowrap;
+}
+
+/* ==================================
+   7. FORMULÁRIO DE CONTACTO
+   ================================== */
+
+form,
+.formulario-contacto {
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.formulario-contacto form {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+}
+
+.formulario-contacto h3 {
+    color: #123b70;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+    font-weight: bold;
+    color: #123b70;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #123b70;
+}
+
+.formulario-contacto button {
+    width: 100%;
+}
+
+#formContacto {
+    border: 1px solid #123b70;
+}
+
+/* ==================================
+   8. RODAPÉ
+   ================================== */
+
+footer {
+    background-color: #123b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+/* ==================================
+   9. RESPONSIVIDADE (TABLET E MÓVEL)
+   ================================== */
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .caixas-sobre,
+    .imagens {
+        grid-template-columns: 1fr;
+    }
+
+    .imagens img {
+        height: 230px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main,
+    .inicio,
+    .sobre-nos,
+    .pagina-servicos,
+    .pagina-contacto {
+        padding: 20px 15px;
+    }
+
+    .destaque-inicio,
+    .introducao-servicos,
+    .informacao-vagas,
+    .formulario-contacto,
+    .caixa-sobre,
+    form {
+        padding: 20px 15px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
