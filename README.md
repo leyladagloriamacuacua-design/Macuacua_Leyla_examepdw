@@ -90,7 +90,7 @@ O website foi desenvolvido com técnicas de CSS responsivo, utilizando Flexbox, 
 **Faculdade:** Faculdade de Ciências e Tecnologia  
 **Curso:** Licenciatura em Informática  
 **Ano:** 2.º Ano  
-**Disciplina:** Programação de Design Web
+**Disciplina:** Programação e Design Web
 
 ## 10. Conclusão
 
