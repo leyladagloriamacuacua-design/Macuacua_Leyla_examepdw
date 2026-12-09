@@ -60,7 +60,7 @@ main a:hover, .botao-inicio:hover, .btn-candidatar:hover, .botao-servicos:hover,
 
 /* Imagem da página Sobre Nós */
 
-.imagem-sobre img { display: block; width: 50%; height: 180px; object-fit: cover; border-radius: 10px; margin: 20px auto; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); }
+.imagem-sobre img { display: block; width: 100%; height: auto; object-fit: contain; border-radius: 10px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); }
 
 /* Imagem da página Serviços */
 
