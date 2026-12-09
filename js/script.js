@@ -49,7 +49,7 @@ if (formulario) {
         // Validar data de nascimento
         if (dataNascimento === "") {
             event.preventDefault();
-            alert("Por favor, introduza a sua data de nascimento!");
+            alert("Por favor, introduza a sua data de candidatura!");
             return;
         }
 
